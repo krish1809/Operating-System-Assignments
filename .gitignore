@@ -1,0 +1,15 @@
+# Compiled binaries / objects
+*.o
+*.out
+*.exe
+a.out
+# Editor / OS junk
+*.swp
+*~
+.DS_Store
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
