@@ -1,0 +1,60 @@
+Run 1
+Expected counter: 30000
+Observed counter: 29997
+Run 2
+Expected counter: 30000
+Observed counter: 29984
+Run 3
+Expected counter: 30000
+Observed counter: 29993
+Run 4
+Expected counter: 30000
+Observed counter: 29992
+Run 5
+Expected counter: 30000
+Observed counter: 29974
+Run 6
+Expected counter: 30000
+Observed counter: 29994
+Run 7
+Expected counter: 30000
+Observed counter: 29995
+Run 8
+Expected counter: 30000
+Observed counter: 29977
+Run 9
+Expected counter: 30000
+Observed counter: 29974
+Run 10
+Expected counter: 30000
+Observed counter: 29971
+Run 11
+Expected counter: 30000
+Observed counter: 29990
+Run 12
+Expected counter: 30000
+Observed counter: 29998
+Run 13
+Expected counter: 30000
+Observed counter: 29996
+Run 14
+Expected counter: 30000
+Observed counter: 29996
+Run 15
+Expected counter: 30000
+Observed counter: 29996
+Run 16
+Expected counter: 30000
+Observed counter: 29997
+Run 17
+Expected counter: 30000
+Observed counter: 29995
+Run 18
+Expected counter: 30000
+Observed counter: 29992
+Run 19
+Expected counter: 30000
+Observed counter: 29995
+Run 20
+Expected counter: 30000
+Observed counter: 29993

@@ -1,0 +1,4 @@
+P3 finishes, A = 2 2 2 0
+P2 finishes, A = 4 2 2 1
+P1 finishes, A = 4 2 3 1
+No deadlock

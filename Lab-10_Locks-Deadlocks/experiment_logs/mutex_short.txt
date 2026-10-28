@@ -1,0 +1,2 @@
+Expected counter: 200000
+Observed counter: 200000

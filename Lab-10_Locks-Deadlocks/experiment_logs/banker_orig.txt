@@ -1,0 +1,2 @@
+Current state, finish order: B C A  -> SAFE
+After B's request, finish order: B C A  -> SAFE, request GRANTED

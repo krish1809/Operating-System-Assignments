@@ -1,0 +1,2 @@
+Current state, finish order: B  -> UNSAFE
+After B's request, finish order: B  -> UNSAFE, request POSTPONED

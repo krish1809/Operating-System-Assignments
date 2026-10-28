@@ -1,0 +1,6 @@
+Initial state sequence: D E A B C -> SAFE
+Before B request, safe sequence: D E A B C -> SAFE
+After tentative grant, sequence: D E A B C -> SAFE, request GRANTED
+Before E request, safe sequence: D E A B C -> SAFE
+After tentative grant, sequence: -> UNSAFE, request POSTPONED
+Final Available: (1 0 1 0)

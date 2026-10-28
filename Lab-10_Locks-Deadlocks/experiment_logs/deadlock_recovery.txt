@@ -1,0 +1,7 @@
+DEADLOCK, deadlocked processes: P1 P2 P3
+Killing P1 (holds 1 resources)
+After recovery:
+P1 finishes, A = 2 1 1 0
+P2 finishes, A = 4 1 1 1
+P3 finishes, A = 4 2 3 1
+Deadlock resolved; all processes can finish.

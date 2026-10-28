@@ -1,0 +1,4 @@
+P1 finishes, A = 1 1 0 0 0 0
+P3 finishes, A = 1 1 0 0 0 0
+P6 finishes, A = 1 1 0 0 0 1
+DEADLOCK, deadlocked processes: P2 P4 P5 P7

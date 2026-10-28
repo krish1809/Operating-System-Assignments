@@ -1,0 +1,6 @@
+Expected counter: 30000
+Observed counter: 30000
+Expected counter: 30000
+Observed counter: 30000
+Expected counter: 30000
+Observed counter: 30000

@@ -1,0 +1,27 @@
+Philosopher 1 eats, eating now: 1
+Philosopher 3 eats, eating now: 2
+Philosopher 5 eats, eating now: 2
+Philosopher 2 eats, eating now: 2
+Philosopher 4 eats, eating now: 2
+Philosopher 1 eats, eating now: 2
+Philosopher 3 eats, eating now: 2
+Philosopher 5 eats, eating now: 2
+Philosopher 2 eats, eating now: 2
+Philosopher 4 eats, eating now: 2
+Philosopher 1 eats, eating now: 2
+Philosopher 3 eats, eating now: 2
+Philosopher 5 eats, eating now: 2
+Philosopher 2 eats, eating now: 2
+Philosopher 4 eats, eating now: 2
+Philosopher 1 eats, eating now: 2
+Philosopher 3 eats, eating now: 2
+Philosopher 5 eats, eating now: 2
+Philosopher 2 eats, eating now: 2
+Philosopher 4 eats, eating now: 2
+Philosopher 1 eats, eating now: 1
+Philosopher 3 eats, eating now: 2
+Philosopher 5 eats, eating now: 2
+Philosopher 2 eats, eating now: 2
+Philosopher 4 eats, eating now: 1
+Expected meals: 25
+Observed meals: 25
