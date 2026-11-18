@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ProcessPulse - Simulate it, then measure it</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>ProcessPulse</h1>
+    <p class="tag">OS concepts: <b>simulate</b> the textbook, then <b>measure</b> your real kernel and compare.</p>
+  </div>
+  <div class="hdr-right">
+    <button id="playdemo">&#9654; Guided demo</button>
+    <button id="toggledock" class="ghost">Hide backend</button>
+    <div id="caps" class="badge">checking kernel...</div>
+  </div>
+</header>
+
+<div id="demobar" hidden>
+  <div><b id="demostep"></b><div id="demosay"></div></div>
+  <div class="row" style="margin:0">
+    <button id="demopause" class="ghost">Pause</button>
+    <button id="demoskip" class="ghost">Skip step</button>
+    <button id="demostop" class="ghost">Stop</button>
+  </div>
+</div>
+
+<nav id="tabs">
+  <button data-tab="proc" class="on">Processes</button>
+  <button data-tab="cpu">CPU Lab</button>
+  <button data-tab="mem">Memory Lab</button>
+  <button data-tab="dead">Deadlock Lab</button>
+</nav>
+
+<div id="layout">
+<main>
+<!-- ============================ PROCESSES ============================ -->
+<section id="proc" class="tab on">
+  <div id="statcards" class="cards"></div>
+  <div class="split">
+    <div class="panel">
+      <div class="row"><h2>Live process table</h2>
+        <select id="sortby"><option value="memory_mb">sort: memory</option><option value="cpu_percent">sort: CPU %</option><option value="pid">sort: PID</option></select>
+        <button id="refresh">Refresh</button></div>
+      <p class="hint">Read-only view of the kernel's process table (psutil). Click a row to see what the kernel tracks for that process.</p>
+      <div class="scroll"><table id="proctable"></table></div>
+    </div>
+    <div class="panel">
+      <h2>Process detail</h2>
+      <div id="procdetail" class="hint">Click a process.</div>
+      <h3>fork() ancestry of this server</h3>
+      <div id="ancestry"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ CPU ============================ -->
+<section id="cpu" class="tab">
+  <div class="panel">
+    <h2>1 &middot; Simulate: CPU scheduling</h2>
+    <p class="hint">Edit the workload, pick an algorithm. <b>Fair (CFS-style)</b> is the vruntime scheduler modelled on Linux; it uses the <i>nice</i> column, Priority uses <i>priority</i>.</p>
+    <table id="jobs" class="editable"></table>
+    <div class="row">
+      <button id="addjob" class="ghost">+ process</button>
+      <label>Algorithm <select id="algo"></select></label>
+      <label>Quantum <input id="quantum" type="number" min="1" value="2" style="width:4em"></label>
+      <button id="runsched">Run</button>
+      <button id="compare" class="alt">Compare all algorithms</button>
+    </div>
+    <div id="schedout"></div>
+    <div id="compareout"></div>
+  </div>
+  <div class="panel">
+    <h2>2 &middot; Measure: does the real kernel agree?</h2>
+    <p class="hint">Starts one busy-loop process per nice value, forces them all onto <b>one CPU core</b> so they must fight over it, and reads how much CPU time the kernel actually gave each one (<code>/proc/&lt;pid&gt;/schedstat</code>). Then compares with the formula and both simulators.</p>
+    <div class="row">
+      <label>Nice values <input id="nices" value="0, 5, 10" style="width:9em"></label>
+      <label>Window (s) <input id="secs" type="number" min="1" max="10" value="3" style="width:4em"></label>
+      <button id="runcpu">Run on the real kernel</button>
+      <span id="cpustatus" class="hint"></span>
+    </div>
+    <div id="cpuout"></div>
+  </div>
+</section>
+
+<!-- ============================ MEMORY ============================ -->
+<section id="mem" class="tab">
+  <div class="panel">
+    <h2>1 &middot; Simulate: page replacement</h2>
+    <div class="row">
+      <label>Reference string <input id="refs" value="7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2" style="width:22em"></label>
+      <label>Frames <input id="frames" type="number" min="1" max="20" value="3" style="width:4em"></label>
+      <label>Algorithm <select id="palgo"></select></label>
+      <button id="runmem">Run</button>
+    </div>
+    <div id="memout"></div>
+  </div>
+  <div class="panel">
+    <h2>2 &middot; Explore: Belady's anomaly</h2>
+    <p class="hint">More frames should mean fewer faults. Sweep 1..N frames on every algorithm and look for the exception.</p>
+    <div class="row">
+      <label>Reference string <input id="brefs" value="1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5" style="width:22em"></label>
+      <label>Max frames <input id="bmax" type="number" min="2" max="20" value="7" style="width:4em"></label>
+      <button id="runbelady">Sweep</button>
+    </div>
+    <div id="beladyout"></div>
+  </div>
+  <div class="panel">
+    <h2>3 &middot; Measure: demand paging on the real kernel</h2>
+    <p class="hint">A child process asks the kernel for memory with <code>mmap</code>, then touches it. We count the real page faults the kernel reports (<code>getrusage</code>) at each stage.</p>
+    <div class="row">
+      <label>Pages <input id="pages" type="number" min="100" max="50000" value="2000" style="width:6em"></label>
+      <button id="runpaging">Run on the real kernel</button>
+    </div>
+    <div id="pagingout"></div>
+  </div>
+</section>
+
+<!-- ============================ DEADLOCK ============================ -->
+<section id="dead" class="tab">
+  <div class="panel">
+    <h2>1 &middot; Simulate: Banker's algorithm</h2>
+    <p class="hint">One row per process, space-separated resource counts. Default is the classic 5-process, 3-resource example.</p>
+    <div class="grid3">
+      <label>Allocation<textarea id="alloc" rows="5">0 1 0
+2 0 0
+3 0 2
+2 1 1
+0 0 2</textarea></label>
+      <label>Maximum<textarea id="max" rows="5">7 5 3
+3 2 2
+9 0 2
+2 2 2
+4 3 3</textarea></label>
+      <label>Available<textarea id="avail" rows="5">3 3 2</textarea></label>
+    </div>
+    <div class="row">
+      <button id="runsafe">Is the state safe?</button>
+      <span class="sep"></span>
+      <label>Process <input id="rp" type="number" min="0" value="1" style="width:3.5em"></label>
+      <label>Requests <input id="rv" value="1 0 2" style="width:7em"></label>
+      <button id="runreq" class="alt">Should we grant it?</button>
+    </div>
+    <div id="deadout"></div>
+  </div>
+  <div class="panel">
+    <h2>2 &middot; Measure: a real deadlock between real threads</h2>
+    <p class="hint">Two real OS threads take two real locks. A watchdog builds the <b>wait-for graph</b> and reports the cycle. Compare opposite lock order (deadlocks) with a fixed global order (cannot).</p>
+    <div class="row">
+      <button id="rundead">T1: A then B &nbsp;|&nbsp; T2: B then A</button>
+      <button id="runorder" class="alt">T1: A then B &nbsp;|&nbsp; T2: A then B</button>
+    </div>
+    <div id="threadout"></div>
+  </div>
+</section>
+</main>
+<aside id="dock">
+  <div class="dock-head"><b>Backend live</b> <span class="hint">FastAPI, what the server just did</span>
+    <button id="clearlog" class="ghost">Clear</button></div>
+  <p class="hint">Each row is one HTTP request the page sent. Click a row to see the JSON in and out, the handler function, and which simulator or experiment ran.</p>
+  <div id="triplog"><div class="hint" id="trace-empty">Waiting for requests...</div></div>
+</aside>
+</div>
+<footer>ProcessPulse &middot; educational tool &middot; experiments only read kernel counters and clean up the workers they start.</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>

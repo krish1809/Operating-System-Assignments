@@ -1,0 +1,853 @@
+{
+  "collected_at": "2026-11-18 17:34:42",
+  "machine": {
+    "os": "Ubuntu 24.04.3 LTS",
+    "kernel": "7.0.0-43-generic",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13620H",
+    "logical_cpus": 16,
+    "ram_gb": 15.3,
+    "python": "3.12.3"
+  },
+  "cpu_nice": [
+    {
+      "cpu_pinned": 5,
+      "window_s": 4.0,
+      "kernel": "7.0.0-43-generic",
+      "rows": [
+        {
+          "worker": "W1",
+          "nice": 0,
+          "weight": 1024,
+          "cpu_ms": 2787.9,
+          "measured_share": 69.7,
+          "formula_share": 69.71,
+          "sim_fair_share": 69.7,
+          "sim_rr_share": 33.4,
+          "error_vs_formula": -0.01,
+          "runqueue_wait_ms": 1212.1,
+          "timeslices": 414,
+          "involuntary_ctx_switches_total": 464
+        },
+        {
+          "worker": "W2",
+          "nice": 5,
+          "weight": 335,
+          "cpu_ms": 912.1,
+          "measured_share": 22.8,
+          "formula_share": 22.8,
+          "sim_fair_share": 22.8,
+          "sim_rr_share": 33.4,
+          "error_vs_formula": 0.0,
+          "runqueue_wait_ms": 3089.0,
+          "timeslices": 305,
+          "involuntary_ctx_switches_total": 338
+        },
+        {
+          "worker": "W3",
+          "nice": 10,
+          "weight": 110,
+          "cpu_ms": 300.0,
+          "measured_share": 7.5,
+          "formula_share": 7.49,
+          "sim_fair_share": 7.5,
+          "sim_rr_share": 33.2,
+          "error_vs_formula": 0.01,
+          "runqueue_wait_ms": 3701.0,
+          "timeslices": 101,
+          "involuntary_ctx_switches_total": 114
+        }
+      ],
+      "max_error_vs_formula": 0.01,
+      "max_error_rr_vs_measured": 36.300000000000004,
+      "max_error_fair_vs_measured": 0.0
+    },
+    {
+      "cpu_pinned": 0,
+      "window_s": 4.0,
+      "kernel": "7.0.0-43-generic",
+      "rows": [
+        {
+          "worker": "W1",
+          "nice": 0,
+          "weight": 1024,
+          "cpu_ms": 3612.8,
+          "measured_share": 90.32,
+          "formula_share": 90.3,
+          "sim_fair_share": 90.3,
+          "sim_rr_share": 50.0,
+          "error_vs_formula": 0.02,
+          "runqueue_wait_ms": 387.2,
+          "timeslices": 157,
+          "involuntary_ctx_switches_total": 173
+        },
+        {
+          "worker": "W2",
+          "nice": 10,
+          "weight": 110,
+          "cpu_ms": 387.0,
+          "measured_share": 9.68,
+          "formula_share": 9.7,
+          "sim_fair_share": 9.7,
+          "sim_rr_share": 50.0,
+          "error_vs_formula": -0.02,
+          "runqueue_wait_ms": 3603.0,
+          "timeslices": 131,
+          "involuntary_ctx_switches_total": 146
+        }
+      ],
+      "max_error_vs_formula": 0.02,
+      "max_error_rr_vs_measured": 40.32,
+      "max_error_fair_vs_measured": 0.019999999999999574
+    },
+    {
+      "cpu_pinned": 1,
+      "window_s": 4.0,
+      "kernel": "7.0.0-43-generic",
+      "rows": [
+        {
+          "worker": "W1",
+          "nice": 0,
+          "weight": 1024,
+          "cpu_ms": 1986.0,
+          "measured_share": 49.65,
+          "formula_share": 49.64,
+          "sim_fair_share": 49.6,
+          "sim_rr_share": 33.4,
+          "error_vs_formula": 0.01,
+          "runqueue_wait_ms": 2013.1,
+          "timeslices": 664,
+          "involuntary_ctx_switches_total": 733
+        },
+        {
+          "worker": "W2",
+          "nice": 0,
+          "weight": 1024,
+          "cpu_ms": 1984.0,
+          "measured_share": 49.6,
+          "formula_share": 49.64,
+          "sim_fair_share": 49.6,
+          "sim_rr_share": 33.4,
+          "error_vs_formula": -0.04,
+          "runqueue_wait_ms": 2016.1,
+          "timeslices": 668,
+          "involuntary_ctx_switches_total": 735
+        },
+        {
+          "worker": "W3",
+          "nice": 19,
+          "weight": 15,
+          "cpu_ms": 30.0,
+          "measured_share": 0.75,
+          "formula_share": 0.73,
+          "sim_fair_share": 0.8,
+          "sim_rr_share": 33.2,
+          "error_vs_formula": 0.02,
+          "runqueue_wait_ms": 4098.0,
+          "timeslices": 10,
+          "involuntary_ctx_switches_total": 13
+        }
+      ],
+      "max_error_vs_formula": 0.04,
+      "max_error_rr_vs_measured": 32.45,
+      "max_error_fair_vs_measured": 0.050000000000000044
+    },
+    {
+      "cpu_pinned": 1,
+      "window_s": 4.0,
+      "kernel": "7.0.0-43-generic",
+      "rows": [
+        {
+          "worker": "W1",
+          "nice": 0,
+          "weight": 1024,
+          "cpu_ms": 2090.2,
+          "measured_share": 52.26,
+          "formula_share": 52.27,
+          "sim_fair_share": 52.2,
+          "sim_rr_share": 25.0,
+          "error_vs_formula": -0.01,
+          "runqueue_wait_ms": 1908.8,
+          "timeslices": 642,
+          "involuntary_ctx_switches_total": 708
+        },
+        {
+          "worker": "W2",
+          "nice": 3,
+          "weight": 526,
+          "cpu_ms": 1075.7,
+          "measured_share": 26.89,
+          "formula_share": 26.85,
+          "sim_fair_share": 26.9,
+          "sim_rr_share": 25.0,
+          "error_vs_formula": 0.04,
+          "runqueue_wait_ms": 2924.3,
+          "timeslices": 361,
+          "involuntary_ctx_switches_total": 399
+        },
+        {
+          "worker": "W3",
+          "nice": 6,
+          "weight": 272,
+          "cpu_ms": 555.0,
+          "measured_share": 13.88,
+          "formula_share": 13.88,
+          "sim_fair_share": 13.9,
+          "sim_rr_share": 25.0,
+          "error_vs_formula": 0.0,
+          "runqueue_wait_ms": 3438.0,
+          "timeslices": 185,
+          "involuntary_ctx_switches_total": 206
+        },
+        {
+          "worker": "W4",
+          "nice": 9,
+          "weight": 137,
+          "cpu_ms": 279.0,
+          "measured_share": 6.98,
+          "formula_share": 6.99,
+          "sim_fair_share": 7.0,
+          "sim_rr_share": 25.0,
+          "error_vs_formula": -0.01,
+          "runqueue_wait_ms": 3714.0,
+          "timeslices": 93,
+          "involuntary_ctx_switches_total": 105
+        }
+      ],
+      "max_error_vs_formula": 0.04,
+      "max_error_rr_vs_measured": 27.259999999999998,
+      "max_error_fair_vs_measured": 0.05999999999999517
+    },
+    {
+      "cpu_pinned": 1,
+      "window_s": 4.0,
+      "kernel": "7.0.0-43-generic",
+      "rows": [
+        {
+          "worker": "W1",
+          "nice": 0,
+          "weight": 1024,
+          "cpu_ms": 2790.3,
+          "measured_share": 69.76,
+          "formula_share": 69.71,
+          "sim_fair_share": 69.7,
+          "sim_rr_share": 33.4,
+          "error_vs_formula": 0.05,
+          "runqueue_wait_ms": 1209.8,
+          "timeslices": 416,
+          "involuntary_ctx_switches_total": 462
+        },
+        {
+          "worker": "W2",
+          "nice": 5,
+          "weight": 335,
+          "cpu_ms": 912.6,
+          "measured_share": 22.82,
+          "formula_share": 22.8,
+          "sim_fair_share": 22.8,
+          "sim_rr_share": 33.4,
+          "error_vs_formula": 0.02,
+          "runqueue_wait_ms": 3090.4,
+          "timeslices": 307,
+          "involuntary_ctx_switches_total": 340
+        },
+        {
+          "worker": "W3",
+          "nice": 10,
+          "weight": 110,
+          "cpu_ms": 297.1,
+          "measured_share": 7.43,
+          "formula_share": 7.49,
+          "sim_fair_share": 7.5,
+          "sim_rr_share": 33.2,
+          "error_vs_formula": -0.06,
+          "runqueue_wait_ms": 3704.0,
+          "timeslices": 100,
+          "involuntary_ctx_switches_total": 112
+        }
+      ],
+      "max_error_vs_formula": 0.06,
+      "max_error_rr_vs_measured": 36.36000000000001,
+      "max_error_fair_vs_measured": 0.07000000000000028
+    }
+  ],
+  "demand_paging": [
+    {
+      "page_size": 4096,
+      "pages": 500,
+      "after_mmap": {
+        "new_faults": 0,
+        "new_resident_pages": 0
+      },
+      "first_touch": {
+        "new_faults": 500,
+        "new_resident_pages": 500
+      },
+      "second_touch": {
+        "new_faults": 0,
+        "new_resident_pages": 0
+      },
+      "simulator_prediction": {
+        "reasoning": "Touching `pages` distinct pages for the first time is `pages` compulsory misses. With enough frames, the Optimal/LRU/FIFO simulators all report exactly that many faults.",
+        "faults": 500
+      },
+      "size_mb": 1.95
+    },
+    {
+      "page_size": 4096,
+      "pages": 2000,
+      "after_mmap": {
+        "new_faults": 0,
+        "new_resident_pages": 0
+      },
+      "first_touch": {
+        "new_faults": 2000,
+        "new_resident_pages": 2000
+      },
+      "second_touch": {
+        "new_faults": 0,
+        "new_resident_pages": 0
+      },
+      "simulator_prediction": {
+        "reasoning": "Touching `pages` distinct pages for the first time is `pages` compulsory misses. With enough frames, the Optimal/LRU/FIFO simulators all report exactly that many faults.",
+        "faults": 2000
+      },
+      "size_mb": 7.81
+    },
+    {
+      "page_size": 4096,
+      "pages": 20000,
+      "after_mmap": {
+        "new_faults": 0,
+        "new_resident_pages": 0
+      },
+      "first_touch": {
+        "new_faults": 20000,
+        "new_resident_pages": 20000
+      },
+      "second_touch": {
+        "new_faults": 0,
+        "new_resident_pages": 0
+      },
+      "simulator_prediction": {
+        "reasoning": "Touching `pages` distinct pages for the first time is `pages` compulsory misses. With enough frames, the Optimal/LRU/FIFO simulators all report exactly that many faults.",
+        "faults": 20000
+      },
+      "size_mb": 78.12
+    }
+  ],
+  "belady": {
+    "frames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "series": {
+      "FIFO": [
+        12,
+        12,
+        9,
+        10,
+        5,
+        5,
+        5
+      ],
+      "LRU": [
+        12,
+        12,
+        10,
+        8,
+        5,
+        5,
+        5
+      ],
+      "Optimal": [
+        12,
+        9,
+        7,
+        6,
+        5,
+        5,
+        5
+      ],
+      "Clock": [
+        12,
+        12,
+        9,
+        10,
+        5,
+        5,
+        5
+      ]
+    },
+    "anomalies": [
+      {
+        "algorithm": "FIFO",
+        "frames_from": 3,
+        "frames_to": 4,
+        "faults_from": 9,
+        "faults_to": 10
+      },
+      {
+        "algorithm": "Clock",
+        "frames_from": 3,
+        "frames_to": 4,
+        "faults_from": 9,
+        "faults_to": 10
+      }
+    ],
+    "distinct_pages": 5
+  },
+  "textbook_paging": {
+    "FIFO": 15,
+    "LRU": 12,
+    "Optimal": 9,
+    "Clock": 14
+  },
+  "scheduling": {
+    "jobs": [
+      {
+        "pid": "P1",
+        "arrival": 0,
+        "burst": 8,
+        "priority": 3,
+        "nice": 0
+      },
+      {
+        "pid": "P2",
+        "arrival": 1,
+        "burst": 4,
+        "priority": 1,
+        "nice": 5
+      },
+      {
+        "pid": "P3",
+        "arrival": 2,
+        "burst": 9,
+        "priority": 4,
+        "nice": 0
+      },
+      {
+        "pid": "P4",
+        "arrival": 3,
+        "burst": 5,
+        "priority": 2,
+        "nice": 10
+      }
+    ],
+    "quantum": 2,
+    "summary": [
+      {
+        "algorithm": "FCFS",
+        "avg_waiting": 8.75,
+        "avg_turnaround": 15.25,
+        "avg_response": 8.75,
+        "context_switches": 3,
+        "cpu_utilization": 100.0
+      },
+      {
+        "algorithm": "SJF",
+        "avg_waiting": 7.75,
+        "avg_turnaround": 14.25,
+        "avg_response": 7.75,
+        "context_switches": 3,
+        "cpu_utilization": 100.0
+      },
+      {
+        "algorithm": "SRTF",
+        "avg_waiting": 6.5,
+        "avg_turnaround": 13.0,
+        "avg_response": 4.25,
+        "context_switches": 4,
+        "cpu_utilization": 100.0
+      },
+      {
+        "algorithm": "Round Robin",
+        "avg_waiting": 12.75,
+        "avg_turnaround": 19.25,
+        "avg_response": 2.0,
+        "context_switches": 12,
+        "cpu_utilization": 100.0
+      },
+      {
+        "algorithm": "Priority",
+        "avg_waiting": 7.75,
+        "avg_turnaround": 14.25,
+        "avg_response": 7.75,
+        "context_switches": 3,
+        "cpu_utilization": 100.0
+      },
+      {
+        "algorithm": "Fair (CFS-style)",
+        "avg_waiting": 13.5,
+        "avg_turnaround": 20.0,
+        "avg_response": 0.75,
+        "context_switches": 20,
+        "cpu_utilization": 100.0
+      }
+    ],
+    "best": {
+      "waiting": "SRTF",
+      "turnaround": "SRTF",
+      "response": "Fair (CFS-style)"
+    }
+  },
+  "banker": {
+    "safety": {
+      "safe": true,
+      "safe_sequence": [
+        "P1",
+        "P3",
+        "P4",
+        "P0",
+        "P2"
+      ],
+      "need": [
+        [
+          7,
+          4,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          4,
+          3,
+          1
+        ]
+      ],
+      "unfinished": [],
+      "steps": [
+        {
+          "process": "P1",
+          "need": [
+            1,
+            2,
+            2
+          ],
+          "work_before": [
+            3,
+            3,
+            2
+          ],
+          "work_after": [
+            5,
+            3,
+            2
+          ]
+        },
+        {
+          "process": "P3",
+          "need": [
+            0,
+            1,
+            1
+          ],
+          "work_before": [
+            5,
+            3,
+            2
+          ],
+          "work_after": [
+            7,
+            4,
+            3
+          ]
+        },
+        {
+          "process": "P4",
+          "need": [
+            4,
+            3,
+            1
+          ],
+          "work_before": [
+            7,
+            4,
+            3
+          ],
+          "work_after": [
+            7,
+            4,
+            5
+          ]
+        },
+        {
+          "process": "P0",
+          "need": [
+            7,
+            4,
+            3
+          ],
+          "work_before": [
+            7,
+            4,
+            5
+          ],
+          "work_after": [
+            7,
+            5,
+            5
+          ]
+        },
+        {
+          "process": "P2",
+          "need": [
+            6,
+            0,
+            0
+          ],
+          "work_before": [
+            7,
+            5,
+            5
+          ],
+          "work_after": [
+            10,
+            5,
+            7
+          ]
+        }
+      ]
+    },
+    "request_P1_1_0_2": {
+      "decision": "GRANT",
+      "granted": true,
+      "reason": "The state after granting is safe.",
+      "safe_sequence": [
+        "P1",
+        "P3",
+        "P4",
+        "P0",
+        "P2"
+      ],
+      "available_after": [
+        2,
+        3,
+        0
+      ]
+    },
+    "request_P0_0_2_0_after_grant": {
+      "decision": "DENY",
+      "granted": false,
+      "reason": "Granting would leave the system in an UNSAFE state, so the request is refused even though the resources are free.",
+      "unfinished": [
+        "P0",
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "available_after": [
+        2,
+        1,
+        0
+      ]
+    }
+  },
+  "thread_deadlock": {
+    "opposite_order": {
+      "mode": "deadlock",
+      "lock_order": {
+        "T1": [
+          "A",
+          "B"
+        ],
+        "T2": [
+          "B",
+          "A"
+        ]
+      },
+      "deadlock_detected": true,
+      "detection": {
+        "cycle": [
+          "T2",
+          "T1"
+        ],
+        "edges": {
+          "T2": "T1",
+          "T1": "T2"
+        },
+        "holders": {
+          "A": "T1",
+          "B": "T2"
+        },
+        "waiting": {
+          "T2": "A",
+          "T1": "B"
+        },
+        "kernel_thread_states": {
+          "T1": "S (sleeping)",
+          "T2": "S (sleeping)"
+        },
+        "victim": "T2"
+      },
+      "completed": [
+        "T1"
+      ],
+      "aborted": [
+        "T2"
+      ],
+      "events": [
+        {
+          "t_ms": 0,
+          "event": "T1 requests A"
+        },
+        {
+          "t_ms": 0,
+          "event": "T1 acquired A"
+        },
+        {
+          "t_ms": 0,
+          "event": "T2 requests B"
+        },
+        {
+          "t_ms": 0,
+          "event": "T2 acquired B"
+        },
+        {
+          "t_ms": 50,
+          "event": "T2 requests A (held by T1) -> BLOCKS"
+        },
+        {
+          "t_ms": 50,
+          "event": "T1 requests B (held by T2) -> BLOCKS"
+        },
+        {
+          "t_ms": 101,
+          "event": "WATCHDOG: cycle T2 -> T1 -> T2 - DEADLOCK; aborting T2"
+        },
+        {
+          "t_ms": 111,
+          "event": "T2 was chosen as victim: rolling back"
+        },
+        {
+          "t_ms": 111,
+          "event": "T2 released B"
+        },
+        {
+          "t_ms": 111,
+          "event": "T1 acquired B"
+        },
+        {
+          "t_ms": 111,
+          "event": "T1 is in its critical section (holds A, B)"
+        },
+        {
+          "t_ms": 161,
+          "event": "T1 released B"
+        },
+        {
+          "t_ms": 161,
+          "event": "T1 released A"
+        }
+      ],
+      "coffman": {
+        "mutual_exclusion": "locks A and B can be held by one thread at a time",
+        "hold_and_wait": "each thread keeps its first lock while asking for the second",
+        "no_preemption": "a lock can only be released by its owner",
+        "circular_wait": "T1 waits for T2 and T2 waits for T1"
+      }
+    },
+    "same_order": {
+      "mode": "ordered",
+      "lock_order": {
+        "T1": [
+          "A",
+          "B"
+        ],
+        "T2": [
+          "A",
+          "B"
+        ]
+      },
+      "deadlock_detected": false,
+      "detection": null,
+      "completed": [
+        "T1",
+        "T2"
+      ],
+      "aborted": [],
+      "events": [
+        {
+          "t_ms": 0,
+          "event": "T1 requests A"
+        },
+        {
+          "t_ms": 0,
+          "event": "T1 acquired A"
+        },
+        {
+          "t_ms": 0,
+          "event": "T2 requests A (held by T1) -> BLOCKS"
+        },
+        {
+          "t_ms": 50,
+          "event": "T1 requests B"
+        },
+        {
+          "t_ms": 50,
+          "event": "T1 acquired B"
+        },
+        {
+          "t_ms": 50,
+          "event": "T1 is in its critical section (holds A, B)"
+        },
+        {
+          "t_ms": 101,
+          "event": "T1 released B"
+        },
+        {
+          "t_ms": 101,
+          "event": "T1 released A"
+        },
+        {
+          "t_ms": 101,
+          "event": "T2 acquired A"
+        },
+        {
+          "t_ms": 151,
+          "event": "T2 requests B"
+        },
+        {
+          "t_ms": 151,
+          "event": "T2 acquired B"
+        },
+        {
+          "t_ms": 151,
+          "event": "T2 is in its critical section (holds A, B)"
+        },
+        {
+          "t_ms": 201,
+          "event": "T2 released B"
+        },
+        {
+          "t_ms": 201,
+          "event": "T2 released A"
+        }
+      ],
+      "coffman": {
+        "mutual_exclusion": "locks A and B can be held by one thread at a time",
+        "hold_and_wait": "each thread keeps its first lock while asking for the second",
+        "no_preemption": "a lock can only be released by its owner",
+        "circular_wait": "BROKEN: both threads lock A before B, so no cycle can form"
+      }
+    }
+  }
+}
