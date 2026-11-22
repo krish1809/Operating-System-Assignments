@@ -1,0 +1,98 @@
+CSL301 OS Lab 11 — Local build and execution evidence
+Environment: Linux container; compiled with GCC using -Wall -Wextra -O2.
+These are real command outputs captured during this package's test run.
+The default philosophers run exits 1 intentionally after deadlock detection.
+
+$ gcc -Wall -Wextra -O2 philosophers.c -o philosophers
+[exit 0]
+
+$ gcc -Wall -Wextra -O2 bankers_request.c -o bankers_request
+[exit 0]
+
+$ gcc -Wall -Wextra -O2 deadlock_demo.c -o deadlock_demo
+[exit 0]
+
+$ gcc -Wall -Wextra -O2 bankers_safety.c -o bankers_safety
+[exit 0]
+
+## Philosophers: intentional deadlock and watchdog recovery
+$ ./philosophers
+P1 picked fork 1
+P2 picked fork 2
+P0 picked fork 0
+P3 picked fork 3
+P4 picked fork 4
+Watchdog: 0 of 5 philosophers finished -> DEADLOCK
+[exit 1]
+
+## Philosophers: fixed lock ordering
+$ ./philosophers fix
+P0 picked fork 0
+P1 picked fork 1
+P2 picked fork 2
+P3 picked fork 3
+P3 picked fork 4 -> EATING meal 1
+P2 picked fork 3 -> EATING meal 1
+P3 picked fork 3
+P1 picked fork 2 -> EATING meal 1
+P2 picked fork 2
+P0 picked fork 1 -> EATING meal 1
+P1 picked fork 1
+P4 picked fork 0
+P3 picked fork 4 -> EATING meal 2
+P2 picked fork 3 -> EATING meal 2
+P1 picked fork 2 -> EATING meal 2
+P3 picked fork 3
+P4 picked fork 4 -> EATING meal 1
+P2 picked fork 2
+P0 picked fork 0
+P1 picked fork 1
+P3 picked fork 4 -> EATING meal 3
+P2 picked fork 3 -> EATING meal 3
+P1 picked fork 2 -> EATING meal 3
+P0 picked fork 1 -> EATING meal 2
+P4 picked fork 0
+P4 picked fork 4 -> EATING meal 2
+P0 picked fork 0
+P0 picked fork 1 -> EATING meal 3
+P4 picked fork 0
+P4 picked fork 4 -> EATING meal 3
+All 5 philosophers ate 3 meals. No deadlock.
+[exit 0]
+
+## Banker's resource-request algorithm
+$ ./bankers_request
+Request 1: P1 asks (1,0,2)
+ GRANTED: new state is safe, sequence P1 P3 P4 P0 P2
+Request 2: P4 asks (3,3,0)
+ WAIT: not enough resources available now
+Request 3: P0 asks (0,2,0)
+ DENIED: granting would leave the system unsafe, P0 must wait
+Request 4: P3 asks (1,0,0)
+ ERROR: P3 asked for more than its maximum claim
+Final Available: 2 3 0
+[exit 0]
+
+## Original two-process deadlock demo: fixed mode
+$ ./deadlock_demo fix
+Mode: FIXED (same order A then B)
+P1 (PID 640): holds resA.lock, wants resB.lock
+P1 (PID 640): got both, working
+P2 (PID 641): holds resA.lock, wants resB.lock
+P2 (PID 641): got both, working
+Both processes finished. No deadlock.
+[exit 0]
+
+## Original Banker's safety demo
+$ ./bankers_safety
+Process  Alloc   Max     Need
+P0       0 1 0   7 5 3   7 4 3
+P1       2 0 0   3 2 2   1 2 2
+P2       3 0 2   9 0 2   6 0 0
+P3       2 1 1   2 2 2   0 1 1
+P4       0 0 2   4 3 3   4 3 1
+Available: 3 3 2
+
+System is in a SAFE state.
+Safe sequence: P1 -> P3 -> P4 -> P0 -> P2
+[exit 0]

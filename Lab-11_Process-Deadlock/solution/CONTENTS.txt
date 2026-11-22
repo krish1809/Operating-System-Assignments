@@ -1,0 +1,23 @@
+LAB11 completed package
+=======================
+
+Required assignment submissions:
+  philosophers.c
+  bankers_request.c
+
+Original files preserved from uploaded LAB11.zip:
+  deadlock_demo.c
+  bankers_safety.c
+
+Compiled Linux executables:
+  philosophers
+  bankers_request
+  deadlock_demo
+  bankers_safety
+
+Documentation and evidence:
+  README.md
+  test-results.txt
+
+All four C files compiled successfully with GCC -Wall -Wextra -O2.
+See test-results.txt for captured outputs of the deadlock, fixed, and Banker's runs.
